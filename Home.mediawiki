@@ -60,7 +60,7 @@
 
 * not all fpr.command have a fpr.rule associated with them and therefore these commands (preservation-actions) have no corresponding list of input formats on which those Commands will act. Currently, fpr2par outputs "inputFiles: Null" for these. 
 
-* For the others, it populates the preservation-actions inputFiles with the fpr.formatversions description and PUID. See https://github.com/artefactual-labs/fpr2par/blob/108e3c7c2e71dceffcf97b6a5db673cb135a3b1b/fpr2par/views.py#L610=#L626
+* For the others, it populates the preservation-actions inputFiles with the fpr.formatversions description and PUID. 
 
 * Event detail commands don't have fpr.rules so its difficult (impossible) to tell to which file formats or format groups they are applied to. They are associated with Tools but for 6 out of 9 FPR event_details that Tool is "echo" and for all 9 of them, an echo call is made. It's not possible to tell from the Dashboard output, METS file, or Archivematica source code, where event_detail commands are actually used. Should they be included as preservation-actions output?
 
