@@ -90,7 +90,7 @@
 ****And: Bundle the screencapture into the dataset
 ****And: Forward the dataset for Ingest processing after all files in the dataset have been checked
 *** e.g. Business Process Modelling Notation:
-
+[[https://raw.githubusercontent.com/artefactual-labs/fpr2par/wiki/images/physics-dataset-bpmn.png]]
 
 * The lack of a premis:IntellectualEntity or pcdm:object like entity to identify "Physics Department Spectogram Dataset XYZ containing deep space probe content" also makes it more difficult to express complex business rules.
 ** The PAR schema should include an entity such as premis:intellectualEntity or pcdm:object. Currently, all PAR business-rules are expressed at the level of file formats (e.g. TIFFs) instead of at a more sophisticated level, e.g. Book XYZ authored by Person ABC.
