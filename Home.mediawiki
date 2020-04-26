@@ -82,6 +82,6 @@
 *** e.g. Gherkin specifications:
 *** e.g. Business Process Modelling Notation:
 
-* The lack of a premis:IntellectualEntity or pcdm:object like entity to identify Physics Department Spectogram Dataset XYZ also makes it more difficult to express complex business rules.
+* The lack of a premis:IntellectualEntity or pcdm:object like entity to identify "Physics Department Spectogram Dataset XYZ containing deep space probe content" also makes it more difficult to express complex business rules.
 ** The PAR schema should include an entity such as premis:intellectualEntity or pcdm:object. Currently, all PAR business-rules are expressed at the level of file formats (e.g. TIFFs) instead of at a more sophisticated level, e.g. Book XYZ authored by Person ABC.
 ** Additionally, the parFile entity does not have a parent or child property (or any relation property). Therefore it can't be used to express a concept such as a TIFF file being a page in a Book that is compiled into a PDF file.
