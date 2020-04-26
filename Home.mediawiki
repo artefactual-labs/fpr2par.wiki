@@ -1,14 +1,14 @@
 
-==fpr2par file-formats comments==
+==PAR file-formats==
 
-* Given the importance of PUIDs to the PAR API, shouldn’t the specification offer a response to “file-formats/{puid}” in addition to the current “file-formats/{guid}”? Users and systems aren’t necessarily going to know the Preservica or Archivematica GUID for a file format but will likely have the PUID handy. So: “api/par/file-formats/x-fmt/2” or api/par/fle-formats/fmt/116”.
+* Given the importance of PUIDs to the PAR API, shouldn’t the API specification offer a response to “file-formats/{puid}” in addition to the current “file-formats/{guid}”? Users and systems aren’t necessarily going to know the Preservica or Archivematica GUID for a file format but will likely have the PUID handy. So: “api/par/file-formats/x-fmt/2” or api/par/fle-formats/fmt/116”.
 
-* The Archivematica Format Policy Registry (FPR) contains rules for formats that do not have a PUID, eg. “Generic GIF, Generic JPG”. It also contains four Disk Image formats that have been assigned the PUID "archivematica-fmt/#". Rather than leaving them out altogether because they do not have a PRONOM PUID associated with them, for these, it is assumed it is appropriate to use the format: 
+* The Archivematica Format Policy Registry (FPR) contains rules for formats that do not have a PUID, eg. “Generic GIF, Generic JPG”. It also contains four Disk Image formats that have been assigned the PUID "archivematica-fmt/#". Rather than leaving these out altogether because they do not have a PRONOM PUID associated with them, fpr2par uses the format: 
 
 **<pre>{“guid” : “[Archivematica UUID]”, “name”: “Generic JPG”, “namespace” : “https://archivematica.org”}</pre> or 
 **<pre>{"guid" : "[Archivematica UUID]", "name" : "archivematica-fmt/2", "namespace": "https://archivematica.org"}</pre>
 
-* Also, how should the PAR API handle file formats that do not have a PUID, e.g. Pentax RAW, Mozilla Archive Format?
+* How should the PAR API handle file formats that do not have a PUID, e.g. Pentax RAW, Mozilla Archive Format?
 
 * It would be useful to see the PAR preservation-actions that are associated with a file-format. The PAR file-format object should include a preservation-actions property.
 
