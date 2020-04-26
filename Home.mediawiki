@@ -79,7 +79,7 @@
 
 * The "priority" property for the "preservation-action" property in a business-rule entity is not really enough to create more complex business rules such as:
 ** "'''If a spectogram dataset is received from the Physics department, and it contains deep space probe data, then perform message digest calculations and verifications for the files in the dataset, then load it into the Spek tool to capture a screencapture if the spectogram is not in a 3D format. Bundle the screencap into the dataset before subsequent Ingest processing.'''" 
-** Perhaps the use of formal languages in the PAR business-rules can address this:
+** Perhaps the use of formal languages for expressing PAR business-rules can address this:
 *** e.g. a Gherkin specification:
 ****Scenario: A dataset is transferred from the Physics department to the University Archives 
 ****Given: The dataset contains spectograms of deep space probes
