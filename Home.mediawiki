@@ -13,7 +13,7 @@
 * It would be useful to see the PAR preservation-actions that are associated with a file-format. The PAR file-format object should include a preservation-actions property.
 
 ==fpr2par date range parameters==
-* The modified-before and modified-after query parameters are enabled so that PAR API respones only include those records whose localLasModifiedDate falls before and/or after those dates. However, the fpr_format_groups and fpr_tools dataset do not have a modified_date property so this filter cannot be applied to the PAR format-families or tools response.
+* The modified-before and modified-after query parameters are enabled so that PAR API responses only include those records whose localLasModifiedDate falls before and/or after those dates. However, the fpr_format_groups and fpr_tools dataset do not have a modified_date property so this filter cannot be applied to the PAR format-families or tools response.
 
 ==fpr2par tools==
 * The PAR API only returns records for enabled Rules, Tools and Commands. However, the Archivematica FPR only enables one Identification Tool at a time by default. Therefore, the FPR source data is altered for fpr2par to enable the latest version of each (Siegfried, Fido, File extension) so that each is included in Tool responses.
