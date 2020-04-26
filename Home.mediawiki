@@ -74,9 +74,10 @@
 * Some Archivematica preservation-actions are followed by other preservation-actions (e.g. verification and even_detail after normalization). In fpr2par we use the "priority" property for the "preservation-action" property in a business-rule entity to capture this basic sequence.
 
 * Other than for verification and event detail events, we don't have a concept in the FPR database of stacking one preservation action after one another (eg. a succeeding and preceding preservation action) to make it resemble something like business-rules. 
-** We do have an inherent sequence built into default Archivematica processing workflows. Could we parse Archivematica's workflow.json to make inherent business rules explicit in fpr2par?
+** We do have an inherent sequence built into default Archivematica processing workflows. Could we parse Archivematica's ''workflow.json'' to make inherent business rules explicit in fpr2par?
 
-* The "priority" property for the "preservation-action" property in a business-rule entity is not really enough to create more complex business rules such as "If a spectogram dataset is received from the Physics department, perform message digest calculations and verifications for the files in the dataset and then load into the Spek tool to capture a screencapture to bundle into the dataset before subsequent Ingest processing." 
+* The "priority" property for the "preservation-action" property in a business-rule entity is not really enough to create more complex business rules such as:
+** "If a spectogram dataset is received from the Physics department, and it contains deep space probe data, then perform message digest calculations and verifications for the files in the dataset, then load into the Spek tool to capture a screencapture if the spectogram is not in a 3D format. Bundle the screencap into the dataset before subsequent Ingest processing." 
 ** Perhaps the use of formal languages in the PAR business-rules can address this:
 *** e.g. Gherkin specifications:
 *** e.g. Business Process Modelling Notation:
