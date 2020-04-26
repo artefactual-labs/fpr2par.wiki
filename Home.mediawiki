@@ -68,22 +68,18 @@
 * fpr.rules "purpose" values can be a noun (e.g. "thumbnail") or verbs with different tenses (e.g. "preservation", "extract"). Likewise fpr.commands "description" can be a Tool name (e.g. ExifTool, FFprobe), an action description (e.g. "Get event detail text for 7z extraction"), a noun ("Ghostscript event detail"), or an action state ("Extracting RAR format"). This makes it difficult (nearly impossible) to parse them systematically into consistent natural language statements to use as business rules, such as "For preservation of BMP files transcode to TIFF using convert" or "For PDF files use Ghostscript to write preservation event details to METS.XML "
 ** Therefore, the note "This rule has been automatically parsed from Archivematica FPR values and needs further editing." was added to each fpr2par business-rules response.
 
-* Event detail commands don't have rules associated with them so they are not included as PAR business rules
-
 * We have 959 ID Rules which are all for identifying Files by file extension. So "if extension = A then format = B" should these be included as "business rules"? They have been excluded for now because of the simple level at which they are expressed.
 
-* The PAR schema does not include an entity such as premis:intellectualEntity or pcdm:object. This means that all PAR business-rules are expressed at the level of file formats (e.g. TIFFs) instead of at a more sophisticated level, e.g. Book XYZ authored by Person ABC.
-** Additionally, the parFile entity does not have a parent or child property (or any relation property). Therefore it can't be used to express a concept such as a TIFF file being a page in a Book that is compiled into a PDF file.
+* Some Archivematica preservation-actions are followed by other preservation-actions (e.g. verification and even_detail after normalization). In fpr2par we use the "priority" property for the "preservation-action" property in a business-rule entity to capture this basic sequence.
 
-* Some Archivematica preservation-actions are followed by other preservation-actions (e.g. verification and even_detail after normalization). There is no way to record that in a preservation-action record. But we can use the "priority" property for the "preservation-action" property in a business-rule entity to capture such an sequence.
-** There is currently no way to infer such a sequence from FPR data. It would have to be added manually to fpr2par data where applicable.
-
-* In the FPR we don't have a concept of stacking one preservation action after one another (eg. a succeeding and preceding preservation action) to make it resemble something like business-rules. In PAR this can be done using the preservation-action "priority" property in business-rules. 
+* Other than for verification and event detail events, we don't have a concept in the FPR database of stacking one preservation action after one another (eg. a succeeding and preceding preservation action) to make it resemble something like business-rules. 
 ** We do have an inherent sequence built into default Archivematica processing workflows. Could we parse Archivematica's workflow.json to make inherent business rules explicit in fpr2par?
 
 * The "priority" property for the "preservation-action" property in a business-rule entity is not really enough to create more complex business rules such as "If a spectogram dataset is received from the Physics department, perform message digest calculations and verifications for the files in the dataset and then load into the Spek tool to capture a screencapture to bundle into the dataset before subsequent processing." 
-** The lack of a premis:IntellectualEntity or pcdm:object like entity to identify Physics Department Spectogram Dataset XYZ also makes this more difficult.
+** Perhaps the use of formal languages in the PAR business-rules can address this:
+*** e.g. Gherkin specifications:
+*** e.g. Business Process Modelling Notation:
 
-* Perhaps the use of formal languages in the PAR business-rules can address this:
-** e.g. Gherkin specifications:
-** e.g. Business Process Modelling Notation:
+* The lack of a premis:IntellectualEntity or pcdm:object like entity to identify Physics Department Spectogram Dataset XYZ also makes it more difficult to express complex business rules.
+** The PAR schema should include an entity such as premis:intellectualEntity or pcdm:object. Currently, all PAR business-rules are expressed at the level of file formats (e.g. TIFFs) instead of at a more sophisticated level, e.g. Book XYZ authored by Person ABC.
+** Additionally, the parFile entity does not have a parent or child property (or any relation property). Therefore it can't be used to express a concept such as a TIFF file being a page in a Book that is compiled into a PDF file.
