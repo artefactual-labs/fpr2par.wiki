@@ -81,6 +81,14 @@
 ** "'''If a spectogram dataset is received from the Physics department, and it contains deep space probe data, then perform message digest calculations and verifications for the files in the dataset, then load it into the Spek tool to capture a screencapture if the spectogram is not in a 3D format. Bundle the screencap into the dataset before subsequent Ingest processing.'''" 
 ** Perhaps the use of formal languages in the PAR business-rules can address this:
 *** e.g. Gherkin specifications:
+****Scenario: A dataset is transferred from the Physics department to the University Archives 
+****Given: The dataset contains spectograms of deep space probes
+****When: The verification of enclosed file checksums has a positive result
+****And: If an enclosed spectogram is not in a 3D format
+****Then: Load the spectogram into Spek
+****And: Generate a screencapture
+****And: Bundle the screencapture into the dataset
+****And: Forward the dataset for Ingest processing after all files in the dataset have been checked
 *** e.g. Business Process Modelling Notation:
 
 * The lack of a premis:IntellectualEntity or pcdm:object like entity to identify "Physics Department Spectogram Dataset XYZ containing deep space probe content" also makes it more difficult to express complex business rules.
