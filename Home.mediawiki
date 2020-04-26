@@ -72,6 +72,7 @@
 ** There are no enabled fpr.idRules for Siegfried or Fido. Therefore fpr2par currently does not output any business rules for the "Identification" preservation-action-type. This could be addressed by hard-coding some related values into the fpr.rules source data. It could be done for all three Identification tools (all three have been changed to "enabled" in fpr2par so that they each output as PAR tools responses) or just for Siegfried which is the default enabled tool in the Archivematica 1.11 release.
 
 * Some Archivematica preservation-actions are followed by other preservation-actions (e.g. verification and even_detail after normalization). In fpr2par we use the "priority" property for the "preservation-action" property in a business-rule entity to capture this basic sequence.
+** See for example, http://parcore.dev.archivematica.org:5000/api/par/business-rules/92fc9828-c601-49a2-8882-7398c304fc5d
 
 * Other than for verification and event detail events, we don't have a concept in the FPR database of stacking one preservation action after one another (eg. a succeeding and preceding preservation action) to make it resemble something like business-rules. 
 ** We do have an inherent sequence built into default Archivematica processing workflows. Could we parse Archivematica's ''workflow.json'' to make inherent business rules explicit in fpr2par?
