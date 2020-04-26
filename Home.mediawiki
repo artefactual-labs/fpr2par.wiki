@@ -3,7 +3,7 @@
 
 * Given the importance of PUIDs to the PAR API, shouldn’t the API specification offer a response to “file-formats/{puid}” in addition to the current “file-formats/{guid}”? Users and systems aren’t necessarily going to know the Preservica or Archivematica GUID for a file format but will likely have the PUID handy. So: “api/par/file-formats/x-fmt/2” or api/par/fle-formats/fmt/116”.
 
-* The Archivematica Format Policy Registry (FPR) contains rules for formats that do not have a PUID, eg. “Generic GIF, Generic JPG”. It also contains four Disk Image formats that have been assigned the PUID "archivematica-fmt/#". Rather than leaving these out altogether because they do not have a PRONOM PUID associated with them, fpr2par uses the format: 
+* The Archivematica Format Policy Registry (FPR) contains rules for formats that do not have a PUID, eg. “Generic GIF, Generic JPG”. It also contains four Disk Image formats that have been assigned the PUID "archivematica-fmt/#". Rather than leaving these out altogether because they do not have a PRONOM PUID associated with them, fpr2par uses the PAR ID format: 
 
 **<pre>{“guid” : “[Archivematica UUID]”, “name”: “Generic JPG”, “namespace” : “https://archivematica.org”}</pre> or 
 **<pre>{"guid" : "[Archivematica UUID]", "name" : "archivematica-fmt/2", "namespace": "https://archivematica.org"}</pre>
