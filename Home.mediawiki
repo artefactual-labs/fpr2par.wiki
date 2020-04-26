@@ -54,7 +54,7 @@
 
 * The fpr.command does have an output_format value (sometimes with a Null value). However, it is a foreign key link to fpr.formatversion which contains a PUID but not a field with a file extension value. In fact, FPR does not record file extensions.
 
-* Therefore, the following rough heuristic is used in fpr2par to generate values for the preservation-action outputFiles property: https://github.com/artefactual-labs/fpr2par/blob/master/fpr2par/views.py#L632-#L658
+* Therefore, the following rough heuristic is used in fpr2par to generate values for the preservation-action outputFiles property: https://github.com/artefactual-labs/fpr2par/blob/master/fpr2par/views.py#L725-#L751
 
 ==fpr2par preservation-actions inputFiles property:==
 
