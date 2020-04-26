@@ -47,7 +47,7 @@ __NOTOC__
 **packing
 **policy assignment
 **replication
-***transfer
+**transfer
 
 ==preservation-actions outputFiles property:==
 
