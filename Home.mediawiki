@@ -12,10 +12,10 @@
 
 * It would be useful to see the PAR preservation-actions that are associated with a file-format. The PAR file-format object should include a preservation-actions property.
 
-==Date range parameters==
+==fpr2par date range parameters==
 * The modified-before and modified-after query parameters are enabled so that PAR API respones only include those records whose localLasModifiedDate falls before and/or after those dates. However, the fpr_format_groups and fpr_tools dataset do not have a modified_date property so this filter cannot be applied to the PAR format-families or tools response.
 
-==fpr2par tools comments==
+==fpr2par tools==
 * The PAR API only returns records for enabled Rules, Tools and Commands. However, the Archivematica FPR only enables one Identification Tool at a time by default. Therefore, the FPR source data is altered for fpr2par to enable the latest version of each (Siegfried, Fido, File extension) so that each is included in Tool responses.
 
 * It would be useful to see the PAR preservation-actions that are associated with a tool. The PAR tool object should include a preservation-actions property.
@@ -48,7 +48,7 @@
 **replication
 **transfer
 
-==preservation-actions outputFiles property:==
+==fpr2par preservation-actions outputFiles property:==
 
 * The PAR API preservation-actions response expects the names of outputFiles. However, in the FPR these are embedded in the contents of a fpr.command.command_script value and are not stored separately. There is no consistent pattern to extrapolate from as each command script is different.
 
@@ -56,14 +56,15 @@
 
 * Therefore, the following rough heuristic is used in fpr2par to generate values for the preservation-action outputFiles property: https://github.com/artefactual-labs/fpr2par/blob/master/fpr2par/views.py#L632-#L658
 
-==preservation-actions inputFiles property:==
+==fpr2par preservation-actions inputFiles property:==
 
 * not all fpr.command have a fpr.rule associated with them and therefore these commands (preservation-actions) have no corresponding list of input formats on which those Commands will act. Currently, fpr2par outputs "inputFiles: Null" for these. 
+
 * For the others, it populates the preservation-actions inputFiles with the fpr.formatversions description and PUID. See https://github.com/artefactual-labs/fpr2par/blob/108e3c7c2e71dceffcf97b6a5db673cb135a3b1b/fpr2par/views.py#L610=#L626
 
 * Event detail commands don't have fpr.rules so its difficult (impossible) to tell to which file formats or format groups they are applied to. They are associated with Tools but for 6 out of 9 FPR event_details that Tool is "echo" and for all 9 of them, an echo call is made. It's not possible to tell from the Dashboard output, METS file, or Archivematica source code, where event_detail commands are actually used. Should they be included as preservation-actions output?
 
-==business-rules==
+==PAR business-rules==
 * fpr.rules "purpose" values can be a noun (e.g. "thumbnail") or verbs with different tenses (e.g. "preservation", "extract"). Likewise fpr.commands "description" can be a Tool name (e.g. ExifTool, FFprobe), an action description (e.g. "Get event detail text for 7z extraction"), a noun ("Ghostscript event detail"), or an action state ("Extracting RAR format"). This makes it difficult (nearly impossible) to parse them systematically into consistent natural language statements to use as business rules, such as "For preservation of BMP files transcode to TIFF using convert" or "For PDF files use Ghostscript to write preservation event details to METS.XML "
 ** Therefore, the note "This rule has been automatically parsed from Archivematica FPR values and needs further editing." was added to each fpr2par business-rules response.
 
