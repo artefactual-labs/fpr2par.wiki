@@ -90,7 +90,7 @@
 ****And: Generate a screencapture
 ****And: Bundle the screencapture into the dataset
 ****And: Forward the dataset for Ingest processing after all files in the dataset have been checked
-*** e.g. a Business Process Modelling Notation ([https://en.wikipedia.org/wiki/Business_Process_Model_and_Notation BPMN]) specification (which produces [https://github.com/artefactual-labs/fpr2par/blob/wiki/images/physics-dataset-bpmn.xml structured DSL rules] in addition to a diagram notation):
+*** e.g. a Business Process Modelling Notation ([https://en.wikipedia.org/wiki/Business_Process_Model_and_Notation BPMN]) specification which produces [https://github.com/artefactual-labs/fpr2par/blob/wiki/images/physics-dataset-bpmn.xml structured DSL rules] in addition to a diagram notation:
 
 [[https://raw.githubusercontent.com/artefactual-labs/fpr2par/wiki/images/physics-dataset-bpmn.png]]
 
