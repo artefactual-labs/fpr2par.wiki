@@ -79,7 +79,7 @@
 
 * The "priority" property for the "preservation-action" property in a business-rule entity is not really enough to create more complex business rules such as:
 ** "'''If a spectogram dataset is received from the Physics department, and it contains deep space probe data, then perform message digest calculations and verifications for the files in the dataset, then load it into the Spek tool to capture a screencapture if the spectogram is not in a 3D format. Bundle the screencap into the dataset before subsequent Ingest processing.'''" 
-** Perhaps the use of formal languages for expressing PAR business-rules can address this:
+** Perhaps the adoption of formal languages for expressing PAR business-rules can address this:
 *** e.g. a [https://cucumber.io/docs/gherkin/reference/ Gherkin] specification:
 ****Scenario: A dataset is transferred from the Physics department to the University Archives 
 ****Given: The dataset contains spectograms of deep space probes
@@ -97,3 +97,11 @@
 * The lack of a premis:IntellectualEntity or pcdm:object like entity to identify "Physics Department Spectogram Dataset XYZ containing deep space probe content" also makes it more difficult to express complex business rules.
 ** The PAR schema should include an entity such as premis:intellectualEntity or pcdm:object. Currently, all PAR business-rules are expressed at the level of file formats (e.g. TIFFs) instead of at a more sophisticated level, e.g. Book XYZ authored by Person ABC.
 ** Additionally, the parFile entity does not have a parent or child property (or any relation property). Therefore it can't be used to express a concept such as a TIFF file being a page in a Book that is compiled into a PDF file.
+
+==Writing to FPR databases==
+* The current design of the fpr2par application is based on using [https://github.com/artefactual-labs/fpr2par#load-fpr-data-from-your-own-instance-of-archivematica FPR database dumps] as its data source. This works well to publish FPR data, either in web-browsable format or via a PAR API. However, it does not address use cases where data needs to be written to a FPR instance. For now, this is only possible via the Archivematica Preservation Planning dashboard. 
+** Perhaps this is desirable for Archivematica users that want to share their FPR policies with the digital preservation community but are wary of providing write (e.g. POST, PUT, DELETE) access to their FPR databases online.
+* On the other hand, this current design does raise the question of what is fpr2par's (future) role in relation to Archivematica and the FPR itself?
+** One approach would be to invest the development time to make fpr2par capable of writing to a FPR database. It's current database model is based explicitly on the FPR data model. Rather than load data from JSON fixtures into its SQLlite database, the SQLAlchemy wrapper could be redirected to interact directly with the FPR Percona database for both read and write functionality.
+* Another approach would be to make fpr2par a replacement for the FPR itself, wherein Archivematica would poll the fpr2par API (or a dump/sync of its data accessed in a non-HTTP protocol) for information about what digital preservation actions to take and which business rules to apply as its processing digital materials.
+** This could end up being just a sideways move to what the FPR already provides. Therefore, there should be demonstrable advantages for Archivematica to consume PAR data (e.g. more comprehensive and sophisticated business rules) to make such a switch.
