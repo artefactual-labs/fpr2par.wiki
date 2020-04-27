@@ -62,7 +62,6 @@
 
 * For the others, it populates the preservation-actions inputFiles with the fpr.formatversions description and PUID. 
 
-* Event detail commands don't have fpr.rules so its difficult (impossible) to tell to which file formats or format groups they are applied to. They are associated with Tools but for 6 out of 9 FPR event_details that Tool is "echo" and for all 9 of them, an echo call is made. It's not possible to tell from the Dashboard output, METS file, or Archivematica source code, where event_detail commands are actually used. Should they be included as preservation-actions output?
 
 ==PAR business-rules==
 * fpr.rules "purpose" values can be a noun (e.g. "thumbnail") or verbs with different tenses (e.g. "preservation", "extract"). Likewise fpr.commands "description" can be a Tool name (e.g. ExifTool, FFprobe), an action description (e.g. "Get event detail text for 7z extraction"), a noun ("Ghostscript event detail"), or an action state ("Extracting RAR format"). This makes it difficult (nearly impossible) to parse them systematically into consistent natural language statements to use as business rules, such as "For preservation of BMP files transcode to TIFF using convert" or "For PDF files use Ghostscript to write preservation event details to METS.XML "
