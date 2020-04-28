@@ -139,7 +139,7 @@ or:
 
 [[https://raw.githubusercontent.com/artefactual-labs/fpr2par/wiki/images/physics-dataset-bpmn.png]]
 
-
+* Business process/workflow is currently out of scope for PAR. Should it stay that way?
 * The lack of a premis:IntellectualEntity or pcdm:object like entity to identify "Physics Department Spectogram Dataset XYZ containing deep space probe content" also makes it more difficult to express complex business rules.
 ** The PAR schema should include an entity such as premis:intellectualEntity or pcdm:object. Currently, all PAR business-rules are expressed at the level of file formats (e.g. TIFFs) instead of at a more sophisticated level, e.g. Book XYZ authored by Person ABC.
 ** This is related to the work being done to re-evaluate the METS file, namely, writing premis:events at the object level instead of the file level
