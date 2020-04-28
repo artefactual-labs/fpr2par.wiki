@@ -142,7 +142,8 @@ or:
 
 * The lack of a premis:IntellectualEntity or pcdm:object like entity to identify "Physics Department Spectogram Dataset XYZ containing deep space probe content" also makes it more difficult to express complex business rules.
 ** The PAR schema should include an entity such as premis:intellectualEntity or pcdm:object. Currently, all PAR business-rules are expressed at the level of file formats (e.g. TIFFs) instead of at a more sophisticated level, e.g. Book XYZ authored by Person ABC.
-** Additionally, the parFile entity does not have a parent or child property (or any relation property). Therefore it can't be used to express a concept such as a TIFF file being a page in a Book that is compiled into a PDF file.
+** This is related to the work being done to re-evaluate the METS file, namely, writing premis:events at the object level instead of the file level
+* Additionally, the parFile entity does not have a parent or child property (or any relation property). Therefore it can't be used to express a concept such as a TIFF file being a page in a Book that is compiled into a PDF file.
 
 ==Writing to FPR databases==
 * The current design of the fpr2par application is based on using [https://github.com/artefactual-labs/fpr2par#load-fpr-data-from-your-own-instance-of-archivematica FPR database dumps] as its data source. This works well to publish FPR data, either in web-browsable format or via a PAR API. However, it does not address use cases where data needs to be written to a FPR instance. For now, this is only possible via the Archivematica Preservation Planning dashboard. 
