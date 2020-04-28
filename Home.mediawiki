@@ -142,7 +142,9 @@ or:
 
 
 * Is business process/workflow currently out of scope for PAR. Should it stay that way? 
-** See OPF Apr 28 Webinar - slide 9: "the ultimate purpose of PAR is to: facilitate sharing preservation actions between disparate DP systems allow '''well-formed preservation workflows, such as a set of compounded preservation actions''', to be imported from an external trusted source for use within your local environment."
+** See OPF Apr 28 Webinar - slide 9: "the ultimate purpose of PAR is to: 
+***facilitate sharing preservation actions between disparate DP systems 
+***allow '''well-formed preservation workflows, such as a set of compounded preservation actions''', to be imported from an external trusted source for use within your local environment."
 ** There is the argument that business process modelling is over-engineering and blue-skying.
 * The lack of a premis:IntellectualEntity or pcdm:object like entity to identify "Physics Department Spectogram Dataset XYZ containing deep space probe content" also makes it more difficult to express complex business rules.
 ** The PAR schema should include an entity such as premis:intellectualEntity or pcdm:object. Currently, all PAR business-rules are expressed at the level of file formats (e.g. TIFFs) instead of at a more sophisticated level, e.g. Book XYZ authored by Person ABC.
