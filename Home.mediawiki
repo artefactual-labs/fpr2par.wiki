@@ -151,7 +151,7 @@ or:
 ** One approach would be to invest the development time to make fpr2par capable of writing to a FPR database. It's current database model is based explicitly on the FPR data model. Rather than load data from JSON fixtures into its SQLlite database, the SQLAlchemy wrapper could be redirected to interact directly with the FPR Percona database for both read and write functionality.
 * Another approach would be to make fpr2par a replacement for the FPR itself, wherein Archivematica would poll the fpr2par API (or a dump/sync of its data accessed in a non-HTTP protocol) for information about what digital preservation actions to take and which business rules to apply as its processing digital materials through its microservices workflow.
 ** This could end up being just a sideways move to what the FPR already provides. Therefore, there should be demonstrable advantages for Archivematica to consume PAR data (e.g. more comprehensive and sophisticated business rules) to make such a switch.
-** For one, fpr2par could allow for the more comprehensive expression of preservation-actions. See [https://github.com/artefactual-labs/fpr2par/wiki#PAR_preservationactions]
+** For one, fpr2par could allow for the more comprehensive expression of preservation-actions. See above: [https://github.com/artefactual-labs/fpr2par/wiki#PAR_preservationactions]
 ** This should be done gradually (e.g. strangler pattern), introduce as a sidecar, to one microservice at at time. e.g instead of consulting FPR, a newly introduced micro-serivce/business-rule consults fpr2par instead of FPR.
 
 ==PAR governance model==
