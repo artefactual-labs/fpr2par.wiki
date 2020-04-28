@@ -167,3 +167,4 @@ or:
 
 ==PAR governance model==
 * See PCDM & Dublin Core governance models
+* OPF role
