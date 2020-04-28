@@ -151,7 +151,7 @@ or:
 * Tasks
 ** What problem(s) does PAR and fpr2par solve? What are some problem statements? Can we connect to existing Archivematica problem statements?
 ** Synopsis of fpr2par work to data (slidedeck) (May)
-***see Product Support Program as potential audience
+***see Product Support Program & SAD team as potential audience
 ***can be used to attract sponsorship
 ** Prepare for OPF June webinar (May)
 ** Prepare for OPF August webinar
