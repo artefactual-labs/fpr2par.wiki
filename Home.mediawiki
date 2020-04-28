@@ -154,7 +154,7 @@ or:
 
 ==fpr2par Next Steps==
 * Tasks
-** What problem(s) does PAR and fpr2par solve? What are some problem statements? Can we connect to existing Archivematica problem statements? What do Archivematica users want that fpr2par/PAR could solve? Do they see any value in this beyond the participating vendors?
+** What problem(s) does PAR and fpr2par solve? What are some problem statements? Can we connect to existing Archivematica problem statements? What do Archivematica users want that fpr2par/PAR could solve? Does anyone beyond the participating vendors see any value in this?
 *** See OPF Apr 28 Webinar - slide 10 - automated PRONOM updates via API requests
 *** See OPF Apr 28 Webinar - slide 11 - re-characterize a collection:
 ****A repository system uses the PAR API to query a signature for new format information.
