@@ -148,7 +148,11 @@ or:
 * Additionally, the parFile entity does not have a parent or child property (or any relation property). Therefore it can't be used to express a concept such as a TIFF file being a page in a Book that is compiled into a PDF file.
 
 ==fpr2par Next Steps==
-* What problem(s) does PAR and fpr2par solve? What are some problem statements?
+* Tasks
+** What problem(s) does PAR and fpr2par solve? What are some problem statements? Can we connect to existing Archivematica problem statements?
+** Synopsis of fpr2par work to data (presentation/screencast) (May) - can be used to attract sponsorship
+** Prepare for OPF June webinar (May)
+** Prepare for OPF August webinar
 * The current design of the fpr2par application is based on using [https://github.com/artefactual-labs/fpr2par#load-fpr-data-from-your-own-instance-of-archivematica FPR database dumps] as its data source. This works well to publish FPR data, either in web-browsable format or via a PAR API. However, it does not address use cases where data needs to be written to a FPR instance. For now, this is only possible via the Archivematica Preservation Planning dashboard. 
 ** Perhaps this is desirable for Archivematica users that want to share their FPR policies with the digital preservation community but are wary of providing write (e.g. POST, PUT, DELETE) access to their FPR databases online.
 * On the other hand, this current design does raise the question of what is fpr2par's (future) role in relation to Archivematica and the FPR itself?
