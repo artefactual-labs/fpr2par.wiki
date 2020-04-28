@@ -141,7 +141,9 @@ or:
 [[https://raw.githubusercontent.com/artefactual-labs/fpr2par/wiki/images/physics-dataset-bpmn.png]]
 
 
-* Business process/workflow is currently out of scope for PAR. Should it stay that way? There is the argument that business process modelling is over-engineering and blue-skying.
+* Is business process/workflow currently out of scope for PAR. Should it stay that way? 
+** See OPF Apr 28 Webinar - slide 9: "the ultimate purpose of PAR is to: facilitate sharing preservation actions between disparate DP systems allow '''well-formed preservation workflows, such as a set of compounded preservation actions''', to be imported from an external trusted source for use within your local environment."
+** There is the argument that business process modelling is over-engineering and blue-skying.
 * The lack of a premis:IntellectualEntity or pcdm:object like entity to identify "Physics Department Spectogram Dataset XYZ containing deep space probe content" also makes it more difficult to express complex business rules.
 ** The PAR schema should include an entity such as premis:intellectualEntity or pcdm:object. Currently, all PAR business-rules are expressed at the level of file formats (e.g. TIFFs) instead of at a more sophisticated level, e.g. Book XYZ authored by Person ABC.
 ** This is related to the work being done to re-evaluate the METS file, namely, writing premis:events at the object level instead of the file level
@@ -150,6 +152,7 @@ or:
 ==fpr2par Next Steps==
 * Tasks
 ** What problem(s) does PAR and fpr2par solve? What are some problem statements? Can we connect to existing Archivematica problem statements? What do Archivematica users want that fpr2par/PAR could solve? Do they see any value in this beyond the participating vendors?
+*** See OPF Apr 28 Webinar - slide 10 - automated PRONOM updates
 ** Synopsis of fpr2par work to date (slidedeck) (May)
 ***see Product Support Program & SAD team as potential audience
 ***can be used to attract sponsorship
