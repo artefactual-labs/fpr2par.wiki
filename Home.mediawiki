@@ -40,15 +40,14 @@ or:
 
 * Implementing the `modified-before`/`-after` date: Including time as part of the implementation/tests provides extra complexity to write and test against. It seems unlikely the response for such an endpoint needs to be so precise, so perhaps dates `yyyy-mm-dd` alone would suffice in the spec?
 
-==fpr2par tools==
-* The PAR API only returns records for enabled Rules, Tools and Commands. However, the Archivematica FPR only enables one Identification Tool at a time by default. Therefore, the FPR source data is altered for fpr2par to enable the latest version of each (Siegfried, Fido, File extension) so that each is included in Tool responses.
-** This will be rolled back. See [https://github.com/artefactual-labs/fpr2par/issues/71 Issue 71] & [https://github.com/artefactual-labs/fpr2par/issues/72 Issue 72]
-* It would be useful to see the PAR preservation-actions that are associated with a tool. The PAR tool object should include a preservation-actions property.
-
 ==FPR Tools, Rules, and Commands in PAR API responses==
 * The FPR separates Identification Tools, Rules, and Commands from other FPR Tools, Rules, and Commands. In fpr2par, these have to be combined into one category for PAR API responses.
 
 * The FPR browsing templates show all enabled and disabled Tools, Rules, and Commands. The PAR API only returns records for enabled Rules, Tools and Commands. 
+
+* The PAR API only returns records for enabled Rules, Tools and Commands. However, the Archivematica FPR only enables one Identification Tool at a time by default. Therefore, the FPR source data is altered for fpr2par to enable the latest version of each (Siegfried, Fido, File extension) so that each is included in Tool responses.
+** This will be rolled back. See [https://github.com/artefactual-labs/fpr2par/issues/71 Issue 71] & [https://github.com/artefactual-labs/fpr2par/issues/72 Issue 72]
+* It would be useful to see the PAR preservation-actions that are associated with a tool. The PAR tool object should include a preservation-actions property.
 
 ==fpr2par preservation-action-types==
 
