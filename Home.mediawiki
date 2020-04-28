@@ -8,7 +8,7 @@
 <pre>
    {
     “guid” : “[Archivematica UUID]”, 
-    “name”: “Generic JPG”, 
+    “name”: “generic-jpg”, 
     “namespace” : “https://archivematica.org”
    }
 </pre> 
