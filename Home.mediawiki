@@ -90,7 +90,7 @@ or:
 * In particular the properties inputFiles, inputProperties and inputToolArguments are key to this. However, in the FPR these are not broken down into such a granular format. Instead all three are found in a single script in the "command" field (see http://parcore.dev.archivematica.org:5000/fpr_commands).
 ** This makes it difficult to move to a more mechanized/standardized approach of implementing preservation-actions using the existing FPR data
 
-===outputFiles property===
+===fpr2par outputFiles property===
 
 * The PAR API preservation-actions response expects the names of outputFiles. However, in the FPR these are embedded in the contents of a fpr.command.command_script value and are not stored separately. There is no consistent pattern to extrapolate from as each command script is different.
 
@@ -98,7 +98,7 @@ or:
 
 * Therefore, this [https://github.com/artefactual-labs/fpr2par/blob/bf2f1d355d06d85daf809e09eae69a3dea1f2300/fpr2par/views.py#L725-#L751 rough heuristic] is used in fpr2par to generate values for the preservation-action outputFiles property.
 
-===inputFiles property===
+===fpr2par inputFiles property===
 
 * The PAR API preservation-actions response expects the names of inputFiles. However, in the FPR these are embedded in the contents of a fpr.command.command value and are not stored separately. There is no consistent pattern to extrapolate from as each command script is different.
 
@@ -178,7 +178,7 @@ or:
 ** For one, fpr2par could allow for the more comprehensive expression of preservation-actions. See above: [https://github.com/artefactual-labs/fpr2par/wiki#PAR_preservationactions]
 ** This should be done gradually (e.g. strangler pattern), introduce as a sidecar, to one microservice at at time. e.g instead of consulting FPR, a newly introduced micro-serivce/business-rule consults fpr2par instead of FPR.
 
-==PAR governance model==
+===PAR governance model===
 * OPF role
 * See PCDM & Dublin Core governance models
 
