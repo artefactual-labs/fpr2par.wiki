@@ -120,7 +120,7 @@ or:
 ** See for example, [http://parcore.dev.archivematica.org:5000/api/par/business-rules/92fc9828-c601-49a2-8882-7398c304fc5d the business rule for For thumbnail of Digital Negative Format (DNG) (JSON)]
 
 * Other than for verification and event detail events, we don't have a concept in the FPR database of stacking one preservation action after one another (eg. a succeeding and preceding preservation action) to make it resemble something like business-rules. 
-** We do have an inherent sequence built into default Archivematica processing workflows. Could we parse Archivematica's [https://raw.githubusercontent.com/artefactual/archivematica/stable/1.10.x/src/MCPServer/lib/assets/workflow.json workflow.json] to make inherent business rules explicit in fpr2par?
+** We do have an inherent sequence built into default Archivematica processing workflows. Could we parse Archivematica's [https://raw.githubusercontent.com/artefactual/archivematica/stable/1.11.x/src/MCPServer/lib/assets/workflow.json workflow.json] to make inherent business rules explicit in fpr2par?
 
 * The current business-rule properties (description, formatFamilies, formats, id, localLastModifiedDate, notes, preservationActionTypes, preservationActions) along with the "priority" property for the "preservation-action" property in a business-rule entity are not enough to express more complex business rules such as:
 ** "'''If a spectogram dataset is received from the Physics department, and it contains deep space probe data, then perform message digest calculations and verifications for the files in the dataset, then load it into the Spek tool to capture a screencapture if the spectogram is not in a 3D format. Bundle the screencap into the dataset before subsequent Ingest processing.'''" 
