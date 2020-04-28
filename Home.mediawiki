@@ -40,7 +40,7 @@ or:
 
 * Implementing the `modified-before`/`-after` date: Including time as part of the implementation/tests provides extra complexity to write and test against. It seems unlikely the response for such an endpoint needs to be so precise, so perhaps dates `yyyy-mm-dd` alone would suffice in the spec?
 
-==FPR Tools, Rules, and Commands in PAR API responses==
+==FPR tools, rules, and commands in PAR API responses==
 * The FPR separates Identification Tools, Rules, and Commands from other FPR Tools, Rules, and Commands. In fpr2par, these have to be combined into one category for PAR API responses.
 
 * The FPR browsing templates show all enabled and disabled Tools, Rules, and Commands. The PAR API only returns records for enabled Rules, Tools and Commands. 
@@ -151,7 +151,7 @@ or:
 ** This is related to the work being done to re-evaluate the METS file, namely, writing premis:events at the object level instead of the file level
 * Additionally, the parFile entity does not have a parent or child property (or any relation property). Therefore it can't be used to express a concept such as a TIFF file being a page in a Book that is compiled into a PDF file.
 
-==fpr2par Next Steps==
+==fpr2par next steps==
 * Tasks
 ** What problem(s) does PAR and fpr2par solve? What are some problem statements? Can we connect to existing Archivematica problem statements? What do Archivematica users want that fpr2par/PAR could solve? Does anyone beyond the participating vendors see any value in this?
 *** See OPF Apr 28 Webinar - slide 10 - automated PRONOM updates via API requests
