@@ -41,7 +41,7 @@ or:
 
 ==fpr2par tools==
 * The PAR API only returns records for enabled Rules, Tools and Commands. However, the Archivematica FPR only enables one Identification Tool at a time by default. Therefore, the FPR source data is altered for fpr2par to enable the latest version of each (Siegfried, Fido, File extension) so that each is included in Tool responses.
-
+** This will be rolled back. See [https://github.com/artefactual-labs/fpr2par/issues/71 Issue 71] & [https://github.com/artefactual-labs/fpr2par/issues/72 Issue 72]
 * It would be useful to see the PAR preservation-actions that are associated with a tool. The PAR tool object should include a preservation-actions property.
 
 ==FPR Tools, Rules, and Commands in PAR API responses==
@@ -85,7 +85,7 @@ or:
 * The PAR API preservation-actions response expects the names of inputFiles. However, in the FPR these are embedded in the contents of a fpr.command.command value and are not stored separately. There is no consistent pattern to extrapolate from as each command script is different.
 
 * Instead, this [https://github.com/artefactual-labs/fpr2par/blob/master/fpr2par/views.py#L869-#L884 rough heuristic] is used in fpr2par to generate values for the preservation-action inputFiles property.
-** (See [https://github.com/artefactual-labs/fpr2par/issues/78 related issue] 
+** (See [https://github.com/artefactual-labs/fpr2par/issues/78 related issue])
 
 ==PAR business-rules==
 * fpr.rules "purpose" values can be a noun (e.g. "thumbnail") or verbs with different tenses (e.g. "preservation", "extract"). Likewise fpr.commands "description" can be a Tool name (e.g. ExifTool, FFprobe), an action description (e.g. "Get event detail text for 7z extraction"), a noun ("Ghostscript event detail"), or an action state ("Extracting RAR format"). This makes it difficult (nearly impossible) to parse them systematically into consistent natural language statements to use as business rules, such as "For preservation of BMP files transcode to TIFF using convert" or "For PDF files use Ghostscript to write preservation event details to METS.XML "
