@@ -160,6 +160,9 @@ or:
 ****A repository system uses the PAR API to query a signature for new format information.
 ****When new signatures are available they’re automatically downloaded and the identification tool is updated.
 ****The updated tool is automatically run against unidentified files to try to ascertain their format.
+*** See OPF Apr 28 Webinar - slide 9 - 
+****"facilitate sharing preservation actions between disparate DP systems" - So between Archivematica installations, or between Archivematica and other vendor systems (e.g. Preservica)
+****"allow well-formed preservation workflows, such as a set of compounded preservation actions, to be imported from an external trusted source for use within your local environment" - What would that look like in an Archivematica scenario? 
 
 ** Synopsis of fpr2par work to date (slidedeck) (May)
 ***see Product Support Program & SAD team as potential audience
