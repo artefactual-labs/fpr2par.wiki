@@ -180,5 +180,6 @@ or:
 ** This should be done gradually (e.g. strangler pattern), introduce as a sidecar, to one microservice at at time. e.g instead of consulting FPR, a newly introduced micro-serivce/business-rule consults fpr2par instead of FPR.
 
 ==PAR governance model==
-* See PCDM & Dublin Core governance models
 * OPF role
+* See PCDM & Dublin Core governance models
+
