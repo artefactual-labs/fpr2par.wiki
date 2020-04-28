@@ -150,9 +150,9 @@ or:
 ==fpr2par Next Steps==
 * Tasks
 ** What problem(s) does PAR and fpr2par solve? What are some problem statements? Can we connect to existing Archivematica problem statements?
-** Synopsis of fpr2par work to data (presentation/screencast) (May)
+** Synopsis of fpr2par work to data (slidedeck) (May)
 ***see Product Support Program as potential audience
-***can be used to attract sponsorship - 
+***can be used to attract sponsorship
 ** Prepare for OPF June webinar (May)
 ** Prepare for OPF August webinar
 * The current design of the fpr2par application is based on using [https://github.com/artefactual-labs/fpr2par#load-fpr-data-from-your-own-instance-of-archivematica FPR database dumps] as its data source. This works well to publish FPR data, either in web-browsable format or via a PAR API. However, it does not address use cases where data needs to be written to a FPR instance. For now, this is only possible via the Archivematica Preservation Planning dashboard. 
