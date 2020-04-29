@@ -45,8 +45,8 @@ or:
 
 * The FPR browsing templates show all enabled and disabled Tools, Rules, and Commands. The PAR API only returns records for enabled Rules, Tools and Commands. 
 
-* The PAR API only returns records for enabled Rules, Tools and Commands. However, the Archivematica FPR only enables one Identification Tool at a time by default. Therefore, the FPR source data is altered for fpr2par to enable the latest version of each (Siegfried, Fido, File extension) so that each is included in Tool responses.
-** This will be rolled back. See [https://github.com/artefactual-labs/fpr2par/issues/71 Issue 71] & [https://github.com/artefactual-labs/fpr2par/issues/72 Issue 72]
+* The FPR only enables one Identification command (Identify with Siegfried) by default. Therefore, this is the only Identification preservation action returned by fpr2par. See [https://github.com/artefactual-labs/fpr2par/issues/93 related issue]
+
 * It would be useful to see the PAR preservation-actions that are associated with a tool. The PAR tool object should include a preservation-actions property.
 
 ==fpr2par preservation-action-types==
