@@ -103,7 +103,6 @@ or:
 * The PAR API preservation-actions response expects the names of inputFiles. However, in the FPR these are embedded in the contents of a fpr.command.command value and are not stored separately. There is no consistent pattern to extrapolate from as each command script is different.
 
 * Instead, this [https://github.com/artefactual-labs/fpr2par/blob/master/fpr2par/views.py#L869-#L884 rough heuristic] is used in fpr2par to generate values for the preservation-action inputFiles property.
-** (See [https://github.com/artefactual-labs/fpr2par/issues/78 related issue])
 
 
 
