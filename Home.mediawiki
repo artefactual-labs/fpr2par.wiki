@@ -161,7 +161,7 @@ or:
 *** See OPF Apr 28 Webinar - slide 9 - 
 ****"facilitate sharing preservation actions between disparate DP systems" - So between Archivematica installations, or between Archivematica and other vendor systems (e.g. Preservica)
 ****"allow well-formed preservation workflows, such as a set of compounded preservation actions, to be imported from an external trusted source for use within your local environment" - What would that look like in an Archivematica scenario? 
-****not just from other DP systems, but from industry experts (e.g. PDF association, MediaConch group)
+****not just from other DP systems, but from industry experts (e.g. PDF association, Mediaarea team (MediaConch))
 
 ** Synopsis of fpr2par work to date (slidedeck) (May)
 ***see Product Support Program & SAD team as potential audience
